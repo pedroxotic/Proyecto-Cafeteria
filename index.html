@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafetería - Deliciosos Aromas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <span class="logo-icon">☕</span>
+                    <span class="logo-text">Cafetería Deliciosos Aromas</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li><a href="#sobre-nosotros" class="nav-link">Sobre Nosotros</a></li>
+                    <li><a href="#menu" class="nav-link">Menú</a></li>
+                    <li><a href="#horarios" class="nav-link">Horarios</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Bienvenido a Nuestra Cafetería</h1>
+            <p class="hero-subtitle">Donde cada taza cuenta una historia de sabor y tradición</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Ver Menú</a>
+                <a href="#contacto" class="btn btn-secondary">Contactarnos</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre-nosotros" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Sobre Nosotros</h2>
+                <p class="section-subtitle">Conoce nuestra historia y pasión por el café</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Nuestra Historia</h3>
+                    <p>Desde nuestros inicios, nos hemos dedicado a ofrecer la mejor experiencia cafetera. Utilizamos granos seleccionados de las mejores regiones del mundo, tostados artesanalmente para garantizar un sabor excepcional en cada taza.</p>
+                    <p>Nuestro equipo de baristas expertos está comprometido con la excelencia, preparando cada bebida con dedicación y cuidado. Creemos que el café es más que una bebida; es una experiencia que une personas y crea momentos especiales.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <span class="feature-icon">🌱</span>
+                            <h4>Granos Orgánicos</h4>
+                            <p>Seleccionados cuidadosamente</p>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">👨‍🍳</span>
+                            <h4>Baristas Expertos</h4>
+                            <p>Profesionales certificados</p>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">❤️</span>
+                            <h4>Hecho con Amor</h4>
+                            <p>Pasado en cada preparación</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <span>☕</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nuestro Menú</h2>
+                <p class="section-subtitle">Deliciosas opciones para todos los gustos</p>
+            </div>
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="bebidas">Bebidas</button>
+                <button class="category-btn" data-category="postres">Postres</button>
+                <button class="category-btn" data-category="salados">Salados</button>
+            </div>
+            <div class="menu-grid" id="menuGrid">
+                <!-- Bebidas -->
+                <div class="menu-item" data-category="bebidas">
+                    <div class="menu-item-icon">☕</div>
+                    <h3>Espresso</h3>
+                    <p>Un shot intenso de café puro</p>
+                    <span class="price">$45</span>
+                </div>
+                <div class="menu-item" data-category="bebidas">
+                    <div class="menu-item-icon">☕</div>
+                    <h3>Cappuccino</h3>
+                    <p>Espresso con leche vaporizada y espuma</p>
+                    <span class="price">$65</span>
+                </div>
+                <div class="menu-item" data-category="bebidas">
+                    <div class="menu-item-icon">☕</div>
+                    <h3>Latte</h3>
+                    <p>Café suave con leche vaporizada</p>
+                    <span class="price">$70</span>
+                </div>
+                <div class="menu-item" data-category="bebidas">
+                    <div class="menu-item-icon">☕</div>
+                    <h3>Americano</h3>
+                    <p>Espresso con agua caliente</p>
+                    <span class="price">$50</span>
+                </div>
+                <div class="menu-item" data-category="bebidas">
+                    <div class="menu-item-icon">🍵</div>
+                    <h3>Té Varieties</h3>
+                    <p>Selección de tés premium</p>
+                    <span class="price">$55</span>
+                </div>
+                <div class="menu-item" data-category="bebidas">
+                    <div class="menu-item-icon">🥤</div>
+                    <h3>Frappé</h3>
+                    <p>Bebida fría y refrescante</p>
+                    <span class="price">$75</span>
+                </div>
+                <!-- Postres -->
+                <div class="menu-item" data-category="postres">
+                    <div class="menu-item-icon">🍰</div>
+                    <h3>Pastel de Chocolate</h3>
+                    <p>Delicioso pastel casero</p>
+                    <span class="price">$85</span>
+                </div>
+                <div class="menu-item" data-category="postres">
+                    <div class="menu-item-icon">🥐</div>
+                    <h3>Croissant</h3>
+                    <p>Recién horneado, crujiente</p>
+                    <span class="price">$40</span>
+                </div>
+                <div class="menu-item" data-category="postres">
+                    <div class="menu-item-icon">🍪</div>
+                    <h3>Galletas</h3>
+                    <p>Variedad de galletas artesanales</p>
+                    <span class="price">$35</span>
+                </div>
+                <div class="menu-item" data-category="postres">
+                    <div class="menu-item-icon">🧁</div>
+                    <h3>Cupcakes</h3>
+                    <p>Pequeños pasteles decorados</p>
+                    <span class="price">$45</span>
+                </div>
+                <!-- Salados -->
+                <div class="menu-item" data-category="salados">
+                    <div class="menu-item-icon">🥪</div>
+                    <h3>Sándwich Club</h3>
+                    <p>Pavo, jamón y queso</p>
+                    <span class="price">$95</span>
+                </div>
+                <div class="menu-item" data-category="salados">
+                    <div class="menu-item-icon">🥗</div>
+                    <h3>Ensalada Fresca</h3>
+                    <p>Vegetales frescos de temporada</p>
+                    <span class="price">$80</span>
+                </div>
+                <div class="menu-item" data-category="salados">
+                    <div class="menu-item-icon">🥑</div>
+                    <h3>Toast de Aguacate</h3>
+                    <p>Pan tostado con aguacate</p>
+                    <span class="price">$70</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours Section -->
+    <section id="horarios" class="hours">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Horarios</h2>
+                <p class="section-subtitle">Visítanos en nuestros horarios de atención</p>
+            </div>
+            <div class="hours-content">
+                <div class="hours-card">
+                    <h3>Lunes - Viernes</h3>
+                    <p class="hours-time">7:00 AM - 8:00 PM</p>
+                </div>
+                <div class="hours-card">
+                    <h3>Sábado</h3>
+                    <p class="hours-time">8:00 AM - 9:00 PM</p>
+                </div>
+                <div class="hours-card">
+                    <h3>Domingo</h3>
+                    <p class="hours-time">9:00 AM - 6:00 PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contacto</h2>
+                <p class="section-subtitle">Estamos aquí para ayudarte</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <h4>Dirección</h4>
+                            <p>Av. Principal 123, Ciudad</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+52 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">✉️</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p>contacto@cafeteria.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        <div>
+                            <h4>Redes Sociales</h4>
+                            <div class="social-links">
+                                <a href="#" class="social-link">Facebook</a>
+                                <a href="#" class="social-link">Instagram</a>
+                                <a href="#" class="social-link">Twitter</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Teléfono">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Mensaje" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Cafetería Deliciosos Aromas</h4>
+                    <p>Donde cada taza cuenta una historia</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#sobre-nosotros">Sobre Nosotros</a></li>
+                        <li><a href="#menu">Menú</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="footer-social">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Cafetería Deliciosos Aromas. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
